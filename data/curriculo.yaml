@@ -1,0 +1,25 @@
+# Resultados de Aprendizaje (RA) y Criterios de Evaluación (CE)
+# Módulo 5109 · Depuración, limpieza y clasificación de datos · 9 ECTS · 75 horas
+# Texto literal del Real Decreto 183/2026, de 11 de marzo (BOE-A-2026-5869) (BOE-A-2026-5869).
+# https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5869
+RA1:
+  titulo: "Identifica la estructura y variables en los datos en el dominio de aplicación, así como su cobertura y calidad del conjunto, aplicando técnicas exploratorias mediante análisis exploratorios de datos (AED) para la selección de atributos clave en el entrenamiento posterior."
+  ce:
+    a: "Se han descrito técnicas y posibilidades de almacenaje de los datos para componer conjuntos, identificando su naturaleza."
+    b: "Se han detectado datos incorrectamente introducidos, ausencia de valores, una mala codificación de las variables o valores atípicos."
+    c: "Se han identificado la estructura, variables y relaciones de los conjuntos de datos aplicando técnicas exploratorias."
+    d: "Se han identificado entidades, volumetrías, relaciones y atributos, para documentar cada conjunto de datos, describiendo sus características."
+RA2:
+  titulo: "Verifica los datos mediante técnicas estadísticas, escribiendo código para explorar sus atributos y evaluando la cobertura y calidad del conjunto, de modo que permita la selección de los atributos clave para el entrenamiento de modelos."
+  ce:
+    a: "Se han descrito las técnicas estadísticas de análisis de la calidad técnica de los datos, que se aplican para su verificación, explicando sus características y objetivos."
+    b: "Se han aplicado técnicas de evaluación de la calidad de los datos basadas en cálculos estadísticos tales como frecuencia y distribución, para detectar la cobertura y el sesgo, describiendo sus características."
+    c: "Se ha documentado la descripción del resultado de las verificaciones sobre el conjunto de datos, para que se tomen decisiones de diseño sobre la selección y uso del mismo en el modelado."
+RA3:
+  titulo: "Aplica técnicas de selección de datos, depurando, limpiando, construyendo y clasificándolos en conjuntos, para su uso posterior en el modelado analítico."
+  ce:
+    a: "Se han identificado los atributos de los datos, explicando sus características, para su selección según especificaciones del diseño y tomando como base los resultados de las verificaciones realizadas."
+    b: "Se han aplicado técnicas de limpieza y depurado de datos de entrenamiento, tales como la normalización, categorización o imputación de valores ausentes, entre otros, describiendo sus características y operativa."
+    c: "Se ha construido un conjunto de datos depurado, añadiendo posibles variables sintéticas según especificaciones de diseño de los modelos a implementar y según las técnicas de Inteligencia Artificial en las que se basen dichos modelos."
+    d: "Se han descrito las variables sintéticas, tales como normalización de atributos a media cero, desviación típica uno, reescalado de atributos dentro de un rango predefinido y media móvil calculado con respecto a una ventana deslizante temporal."
+    e: "Se ha dividido en particiones de entrenamiento, validación y test el conjunto de datos depurado."

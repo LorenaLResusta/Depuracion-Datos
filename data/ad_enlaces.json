@@ -1,0 +1,552 @@
+{
+ "teoria": {
+  "1.1": {
+   "t": "Dónde viven los conjuntos de datos",
+   "a": "1-dónde-viven-los-conjuntos-de-datos",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "1"
+  },
+  "1.2": {
+   "t": "Entidades, relaciones y volumetría",
+   "a": "2-entidades-relaciones-y-volumetría",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "2"
+  },
+  "1.3": {
+   "t": "Tipos de variables y cómo los ve pandas",
+   "a": "3-tipos-de-variables-y-cómo-los-ve-pandas",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "3"
+  },
+  "1.4": {
+   "t": "Estadística descriptiva imprescindible",
+   "a": "4-estadística-descriptiva-imprescindible",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "4"
+  },
+  "1.5": {
+   "t": "Explorar variable a variable",
+   "a": "5-explorar-variable-a-variable",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "5"
+  },
+  "1.6": {
+   "t": "Explorar relaciones entre variables",
+   "a": "6-explorar-relaciones-entre-variables",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "6"
+  },
+  "1.7": {
+   "t": "Detectar lo que está mal",
+   "a": "7-detectar-lo-que-está-mal",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "7"
+  },
+  "1.8": {
+   "t": "Documentar el conjunto de datos",
+   "a": "8-documentar-el-conjunto-de-datos",
+   "p": "ud01-conjuntos-y-aed/ud01-teoria",
+   "n": "8"
+  },
+  "2.1": {
+   "t": "Las dimensiones de la calidad",
+   "a": "1-las-dimensiones-de-la-calidad",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "1"
+  },
+  "2.2": {
+   "t": "Verificar con estadística",
+   "a": "2-verificar-con-estadística",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "2"
+  },
+  "2.3": {
+   "t": "Frecuencias y distribuciones",
+   "a": "3-frecuencias-y-distribuciones",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "3"
+  },
+  "2.4": {
+   "t": "Cobertura y representatividad",
+   "a": "4-cobertura-y-representatividad",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "4"
+  },
+  "2.5": {
+   "t": "Sesgo y desequilibrio",
+   "a": "5-sesgo-y-desequilibrio",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "5"
+  },
+  "2.6": {
+   "t": "Comparar distribuciones y detectar la deriva",
+   "a": "6-comparar-distribuciones-y-detectar-la-deriva",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "6"
+  },
+  "2.7": {
+   "t": "Automatizar las comprobaciones",
+   "a": "7-automatizar-las-comprobaciones",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "7"
+  },
+  "2.8": {
+   "t": "Documentar y decidir",
+   "a": "8-documentar-y-decidir",
+   "p": "ud02-calidad-estadistica/ud02-teoria",
+   "n": "8"
+  },
+  "3.1": {
+   "t": "Seleccionar los atributos",
+   "a": "1-seleccionar-los-atributos",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "1"
+  },
+  "3.2": {
+   "t": "Principios de una limpieza reproducible",
+   "a": "2-principios-de-una-limpieza-reproducible",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "2"
+  },
+  "3.3": {
+   "t": "Tipos y formatos",
+   "a": "3-tipos-y-formatos",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "3"
+  },
+  "3.4": {
+   "t": "Duplicados",
+   "a": "4-duplicados",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "4"
+  },
+  "3.5": {
+   "t": "Textos y categorías",
+   "a": "5-textos-y-categorías",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "5"
+  },
+  "3.6": {
+   "t": "Valores ausentes",
+   "a": "6-valores-ausentes",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "6"
+  },
+  "3.7": {
+   "t": "Valores atípicos",
+   "a": "7-valores-atípicos",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "7"
+  },
+  "3.8": {
+   "t": "Normalización y categorización",
+   "a": "8-normalización-y-categorización",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "8"
+  },
+  "3.9": {
+   "t": "Encadenar la limpieza",
+   "a": "9-encadenar-la-limpieza",
+   "p": "ud03-limpieza/ud03-teoria",
+   "n": "9"
+  },
+  "4.1": {
+   "t": "Variables sintéticas: qué son y cuáles necesita cada técnica",
+   "a": "1-variables-sintéticas-qué-son-y-cuáles-necesita-cada-técnica",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "1"
+  },
+  "4.2": {
+   "t": "Estandarización: media cero y desviación típica uno",
+   "a": "2-estandarización-media-cero-y-desviación-típica-uno",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "2"
+  },
+  "4.3": {
+   "t": "Reescalado a un rango predefinido",
+   "a": "3-reescalado-a-un-rango-predefinido",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "3"
+  },
+  "4.4": {
+   "t": "Transformaciones y combinaciones",
+   "a": "4-transformaciones-y-combinaciones",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "4"
+  },
+  "4.5": {
+   "t": "Codificar las variables categóricas",
+   "a": "5-codificar-las-variables-categóricas",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "5"
+  },
+  "4.6": {
+   "t": "Calendario, ciclos y retardos",
+   "a": "6-calendario-ciclos-y-retardos",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "6"
+  },
+  "4.7": {
+   "t": "Medias móviles con ventanas deslizantes",
+   "a": "7-medias-móviles-con-ventanas-deslizantes",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "7"
+  },
+  "4.8": {
+   "t": "La fuga de datos",
+   "a": "8-la-fuga-de-datos",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "8"
+  },
+  "4.9": {
+   "t": "Particiones de entrenamiento, validación y test",
+   "a": "9-particiones-de-entrenamiento-validación-y-test",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "9"
+  },
+  "4.10": {
+   "t": "El conjunto final",
+   "a": "10-el-conjunto-final",
+   "p": "ud04-variables-y-particiones/ud04-teoria",
+   "n": "10"
+  }
+ },
+ "practicas": {
+  "1.1": {
+   "t": "Primer vistazo y perfilado",
+   "a": "práctica-11--primer-vistazo-y-perfilado",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "1.2": {
+   "t": "Variable a variable",
+   "a": "práctica-12--variable-a-variable",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "1.3": {
+   "t": "Relaciones y tiempo",
+   "a": "práctica-13--relaciones-y-tiempo",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "1.4": {
+   "t": "Caza de errores",
+   "a": "práctica-14--caza-de-errores",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "1.5": {
+   "t": "Entidades, relaciones y volumetría",
+   "a": "práctica-15--entidades-relaciones-y-volumetría",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "1.P": {
+   "t": "La ficha del conjunto de datos",
+   "a": "tarea-del-proyecto--la-ficha-del-conjunto-de-datos",
+   "p": "ud01-conjuntos-y-aed/ud01-practicas"
+  },
+  "2.1": {
+   "t": "La calidad, dimensión a dimensión",
+   "a": "práctica-21--la-calidad-dimensión-a-dimensión",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "2.2": {
+   "t": "Frecuencias y distribuciones",
+   "a": "práctica-22--frecuencias-y-distribuciones",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "2.3": {
+   "t": "Cobertura y sesgo",
+   "a": "práctica-23--cobertura-y-sesgo",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "2.4": {
+   "t": "Comparar muestras y detectar la deriva",
+   "a": "práctica-24--comparar-muestras-y-detectar-la-deriva",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "2.5": {
+   "t": "Reglas de calidad automáticas",
+   "a": "práctica-25--reglas-de-calidad-automáticas",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "2.P": {
+   "t": "El informe de calidad",
+   "a": "tarea-del-proyecto--el-informe-de-calidad",
+   "p": "ud02-calidad-estadistica/ud02-practicas"
+  },
+  "3.1": {
+   "t": "Elegir los atributos",
+   "a": "práctica-31--elegir-los-atributos",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.2": {
+   "t": "Tipos y formatos",
+   "a": "práctica-32--tipos-y-formatos",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.3": {
+   "t": "Duplicados",
+   "a": "práctica-33--duplicados",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.4": {
+   "t": "Textos y categorías",
+   "a": "práctica-34--textos-y-categorías",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.5": {
+   "t": "Valores ausentes",
+   "a": "práctica-35--valores-ausentes",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.6": {
+   "t": "Atípicos, normalización y categorización",
+   "a": "práctica-36--atípicos-normalización-y-categorización",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "3.P": {
+   "t": "La limpieza reproducible",
+   "a": "tarea-del-proyecto--la-limpieza-reproducible",
+   "p": "ud03-limpieza/ud03-practicas"
+  },
+  "4.1": {
+   "t": "Escalar y comparar",
+   "a": "práctica-41--escalar-y-comparar",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.2": {
+   "t": "Codificar las categorías",
+   "a": "práctica-42--codificar-las-categorías",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.3": {
+   "t": "Variables de calendario y retardos",
+   "a": "práctica-43--variables-de-calendario-y-retardos",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.4": {
+   "t": "Medias móviles y ventanas deslizantes",
+   "a": "práctica-44--medias-móviles-y-ventanas-deslizantes",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.5": {
+   "t": "El conjunto para agrupar personas",
+   "a": "práctica-45--el-conjunto-para-agrupar-personas",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.6": {
+   "t": "Particiones sin trampas",
+   "a": "práctica-46--particiones-sin-trampas",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  },
+  "4.P": {
+   "t": "Los conjuntos de entrenamiento",
+   "a": "tarea-del-proyecto--los-conjuntos-de-entrenamiento",
+   "p": "ud04-variables-y-particiones/ud04-practicas"
+  }
+ },
+ "pra2teo": {
+  "1.1": [
+   "1.1",
+   "1.3"
+  ],
+  "1.2": [
+   "1.4",
+   "1.5"
+  ],
+  "1.3": [
+   "1.6"
+  ],
+  "1.4": [
+   "1.3",
+   "1.7"
+  ],
+  "1.5": [
+   "1.1",
+   "1.2"
+  ],
+  "1.P": [
+   "1.8"
+  ],
+  "2.1": [
+   "2.1",
+   "2.2"
+  ],
+  "2.2": [
+   "2.3"
+  ],
+  "2.3": [
+   "2.4",
+   "2.5"
+  ],
+  "2.4": [
+   "2.6"
+  ],
+  "2.5": [
+   "2.7"
+  ],
+  "2.P": [
+   "2.8"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.2",
+   "3.3"
+  ],
+  "3.3": [
+   "3.4"
+  ],
+  "3.4": [
+   "3.5"
+  ],
+  "3.5": [
+   "3.6"
+  ],
+  "3.6": [
+   "3.7",
+   "3.8"
+  ],
+  "3.P": [
+   "3.2",
+   "3.9"
+  ],
+  "4.1": [
+   "4.2",
+   "4.3"
+  ],
+  "4.2": [
+   "4.5"
+  ],
+  "4.3": [
+   "4.4",
+   "4.6"
+  ],
+  "4.4": [
+   "4.7"
+  ],
+  "4.5": [
+   "4.1",
+   "4.4"
+  ],
+  "4.6": [
+   "4.8",
+   "4.9"
+  ],
+  "4.P": [
+   "4.9",
+   "4.10"
+  ]
+ },
+ "teo2pra": {
+  "1.1": [
+   "1.1",
+   "1.5"
+  ],
+  "1.3": [
+   "1.1",
+   "1.4"
+  ],
+  "1.4": [
+   "1.2"
+  ],
+  "1.5": [
+   "1.2"
+  ],
+  "1.6": [
+   "1.3"
+  ],
+  "1.7": [
+   "1.4"
+  ],
+  "1.2": [
+   "1.5"
+  ],
+  "1.8": [
+   "1.P"
+  ],
+  "2.1": [
+   "2.1"
+  ],
+  "2.2": [
+   "2.1"
+  ],
+  "2.3": [
+   "2.2"
+  ],
+  "2.4": [
+   "2.3"
+  ],
+  "2.5": [
+   "2.3"
+  ],
+  "2.6": [
+   "2.4"
+  ],
+  "2.7": [
+   "2.5"
+  ],
+  "2.8": [
+   "2.P"
+  ],
+  "3.1": [
+   "3.1"
+  ],
+  "3.2": [
+   "3.2",
+   "3.P"
+  ],
+  "3.3": [
+   "3.2"
+  ],
+  "3.4": [
+   "3.3"
+  ],
+  "3.5": [
+   "3.4"
+  ],
+  "3.6": [
+   "3.5"
+  ],
+  "3.7": [
+   "3.6"
+  ],
+  "3.8": [
+   "3.6"
+  ],
+  "3.9": [
+   "3.P"
+  ],
+  "4.2": [
+   "4.1"
+  ],
+  "4.3": [
+   "4.1"
+  ],
+  "4.5": [
+   "4.2"
+  ],
+  "4.4": [
+   "4.3",
+   "4.5"
+  ],
+  "4.6": [
+   "4.3"
+  ],
+  "4.7": [
+   "4.4"
+  ],
+  "4.1": [
+   "4.5"
+  ],
+  "4.8": [
+   "4.6"
+  ],
+  "4.9": [
+   "4.6",
+   "4.P"
+  ],
+  "4.10": [
+   "4.P"
+  ]
+ }
+}

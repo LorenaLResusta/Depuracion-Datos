@@ -1,0 +1,207 @@
+{
+ "conjunto_datos": {
+  "t": "Conjunto de datos",
+  "d": "Colección de datos organizada para un fin, normalmente una o varias tablas en las que cada fila es un ejemplo (un viaje, una persona) y cada columna, un atributo.",
+  "s": "1.1"
+ },
+ "aed": {
+  "t": "Análisis exploratorio de datos (AED)",
+  "d": "Primer estudio de un conjunto de datos con estadísticas y gráficos para conocer su estructura, sus variables, sus relaciones y sus problemas antes de modelar.",
+  "s": "1.1"
+ },
+ "atributo": {
+  "t": "Atributo (variable)",
+  "d": "Cada una de las características que describen un ejemplo: una columna de la tabla. En aprendizaje automático también se llama característica (feature).",
+  "s": "1.1"
+ },
+ "numerica": {
+  "t": "Variable numérica",
+  "d": "Variable que toma valores con los que tiene sentido operar. Es continua si admite cualquier valor de un intervalo (minutos) y discreta si toma valores contables (número de viajes).",
+  "s": "1.3"
+ },
+ "categorica": {
+  "t": "Variable categórica",
+  "d": "Variable que toma valores de un conjunto de categorías. Es nominal si no tienen orden (barrio) y ordinal si lo tienen (tipo de abono: ocasional, mensual, anual).",
+  "s": "1.3"
+ },
+ "cardinalidad": {
+  "t": "Cardinalidad",
+  "d": "Número de valores distintos de una variable. Una variable categórica de cardinalidad alta (como el código postal) es difícil de codificar.",
+  "s": "1.3"
+ },
+ "volumetria": {
+  "t": "Volumetría",
+  "d": "Tamaño de un conjunto de datos: número de filas y columnas, espacio que ocupa y ritmo al que crece.",
+  "s": "1.2"
+ },
+ "ausente": {
+  "t": "Valor ausente",
+  "d": "Dato que falta. Puede faltar completamente al azar (MCAR), al azar según otras variables (MAR) o por una causa relacionada con su propio valor (MNAR).",
+  "s": "1.7"
+ },
+ "atipico": {
+  "t": "Valor atípico",
+  "d": "Valor muy alejado del resto de la distribución. Puede ser un error (un viaje de 9 000 minutos) o un caso real pero raro que conviene conservar.",
+  "s": "1.7"
+ },
+ "iqr": {
+  "t": "Rango intercuartílico (IQR)",
+  "d": "Diferencia entre el tercer y el primer cuartil. La regla de Tukey considera atípicos los valores por debajo de Q1 − 1,5·IQR o por encima de Q3 + 1,5·IQR.",
+  "s": "1.7"
+ },
+ "distribucion": {
+  "t": "Distribución",
+  "d": "Forma en que se reparten los valores de una variable: cuáles son frecuentes y cuáles raros. Se describe con histogramas, medidas de centro, dispersión y forma.",
+  "s": "1.4"
+ },
+ "asimetria": {
+  "t": "Asimetría",
+  "d": "Medida de cuánto se inclina una distribución hacia un lado. Los minutos de los viajes tienen asimetría positiva: muchos viajes cortos y una cola de viajes largos.",
+  "s": "1.4"
+ },
+ "correlacion": {
+  "t": "Correlación",
+  "d": "Medida de la relación entre dos variables numéricas, entre −1 y 1. Pearson mide la relación lineal; Spearman, la relación monótona. Correlación no implica causalidad.",
+  "s": "1.6"
+ },
+ "perfilado": {
+  "t": "Perfilado de datos",
+  "d": "Cálculo automático, columna a columna, de tipos, recuentos, ausentes, valores distintos, mínimos, máximos y distribuciones de un conjunto de datos.",
+  "s": "1.5"
+ },
+ "ficha_datos": {
+  "t": "Ficha del conjunto de datos",
+  "d": "Documento que describe un conjunto de datos: origen, motivo, entidades, variables, volumetría, calidad, limitaciones y usos recomendados. También se conoce como datasheet o tarjeta de datos.",
+  "s": "1.8"
+ },
+ "calidad": {
+  "t": "Calidad de los datos",
+  "d": "Grado en que los datos sirven para su uso. Se mide en dimensiones como completitud, validez, exactitud, consistencia, unicidad y actualidad (norma ISO/IEC 25012).",
+  "s": "2.1"
+ },
+ "completitud": {
+  "t": "Completitud",
+  "d": "Dimensión de la calidad que mide qué proporción de los valores esperados está presente.",
+  "s": "2.1"
+ },
+ "validez": {
+  "t": "Validez",
+  "d": "Dimensión de la calidad que mide si los valores cumplen las reglas del dominio: tipo, formato, rango o lista de valores permitidos.",
+  "s": "2.1"
+ },
+ "consistencia": {
+  "t": "Consistencia",
+  "d": "Dimensión de la calidad que mide si los datos no se contradicen entre sí: que la hora de fin sea posterior a la de inicio o que la estación exista en el catálogo.",
+  "s": "2.1"
+ },
+ "cobertura": {
+  "t": "Cobertura",
+  "d": "Grado en que un conjunto de datos contiene ejemplos de todas las situaciones en las que se va a usar el modelo: barrios, horas, estaciones del año, tipos de persona.",
+  "s": "2.4"
+ },
+ "sesgo": {
+  "t": "Sesgo de los datos",
+  "d": "Diferencia sistemática entre lo que representan los datos y la realidad sobre la que se quiere decidir. Un modelo entrenado con datos sesgados reproduce y amplifica ese sesgo.",
+  "s": "2.5"
+ },
+ "desequilibrio": {
+  "t": "Desequilibrio de clases",
+  "d": "Situación en la que una clase es mucho más frecuente que otras, como las horas con la estación vacía frente a las demás. Dificulta aprender la clase minoritaria.",
+  "s": "2.5"
+ },
+ "deriva": {
+  "t": "Deriva de datos",
+  "d": "Cambio con el tiempo en la distribución de los datos que llegan respecto a los de entrenamiento. Obliga a revisar o reentrenar los modelos.",
+  "s": "2.2"
+ },
+ "hipotesis": {
+  "t": "Prueba de hipótesis",
+  "d": "Procedimiento estadístico que calcula lo probable que sería observar unos datos si una suposición (la hipótesis nula) fuera cierta. El resultado es el valor p.",
+  "s": "2.6"
+ },
+ "chi2": {
+  "t": "Prueba chi cuadrado",
+  "d": "Prueba de hipótesis que compara frecuencias observadas con las esperadas; sirve para ver si la muestra reparte las categorías como la población.",
+  "s": "2.2"
+ },
+ "normalizacion": {
+  "t": "Normalización",
+  "d": "En limpieza, poner los valores en una forma común (mayúsculas, tildes, formatos de fecha, sinónimos). En escalado, transformar los números a una escala común.",
+  "s": "3.5"
+ },
+ "categorizacion": {
+  "t": "Categorización (discretización)",
+  "d": "Conversión de una variable numérica en categorías por intervalos, como la edad en tramos o los minutos en «corto», «medio» y «largo».",
+  "s": "3.8"
+ },
+ "duplicado": {
+  "t": "Duplicado",
+  "d": "Registro que aparece más de una vez. Puede ser exacto (todas las columnas iguales) o aproximado (la misma persona o el mismo viaje escrito de forma algo distinta).",
+  "s": "3.4"
+ },
+ "regex": {
+  "t": "Expresión regular",
+  "d": "Patrón de texto que describe un conjunto de cadenas, como ^46\\d{3}$ para los códigos postales de Valencia. Sirve para validar, buscar y transformar textos.",
+  "s": "3.5"
+ },
+ "canalizacion": {
+  "t": "Canalización (pipeline)",
+  "d": "Secuencia de pasos de preparación y modelado encadenados, que se ajusta con los datos de entrenamiento y se aplica igual a cualquier dato nuevo. En scikit-learn, Pipeline y ColumnTransformer.",
+  "s": "3.9"
+ },
+ "sintetica": {
+  "t": "Variable sintética",
+  "d": "Variable que no está en los datos originales y se calcula a partir de ellos para ayudar al modelo: una proporción, una diferencia, un escalado, una media móvil, el día de la semana.",
+  "s": "4.1"
+ },
+ "estandarizacion": {
+  "t": "Estandarización",
+  "d": "Transformación de una variable para que tenga media cero y desviación típica uno: z = (x − media) / desviación. En scikit-learn, StandardScaler.",
+  "s": "4.2"
+ },
+ "reescalado": {
+  "t": "Reescalado",
+  "d": "Transformación de una variable para que sus valores queden dentro de un rango predefinido, normalmente de 0 a 1: (x − mín) / (máx − mín). En scikit-learn, MinMaxScaler.",
+  "s": "4.3"
+ },
+ "one_hot": {
+  "t": "Codificación one-hot",
+  "d": "Conversión de una variable categórica en tantas columnas de ceros y unos como categorías, con un 1 en la columna de la categoría de cada fila.",
+  "s": "4.5"
+ },
+ "media_movil": {
+  "t": "Media móvil",
+  "d": "Media de los valores de una variable dentro de una ventana que se desplaza en el tiempo, como la media de viajes de los últimos 7 días calculada cada día.",
+  "s": "4.7"
+ },
+ "ventana": {
+  "t": "Ventana deslizante",
+  "d": "Intervalo de tiempo de tamaño fijo que avanza paso a paso sobre una serie temporal; en cada posición se calcula un resumen (media, suma, máximo) de los valores que contiene.",
+  "s": "4.7"
+ },
+ "retardo": {
+  "t": "Retardo (lag)",
+  "d": "Variable que contiene el valor de otra en un momento anterior, como los viajes de la misma hora del día anterior. Muy usada para predecir series temporales.",
+  "s": "4.6"
+ },
+ "fuga": {
+  "t": "Fuga de datos",
+  "d": "Error en el que el modelo usa, al entrenar, información que no tendría disponible al predecir (datos del futuro o del conjunto de test). Da resultados falsamente buenos.",
+  "s": "4.8"
+ },
+ "particion": {
+  "t": "Partición de entrenamiento, validación y test",
+  "d": "División del conjunto de datos en una parte para entrenar, otra para ajustar y elegir modelos (validación) y otra, que no se toca hasta el final, para estimar el rendimiento real (test).",
+  "s": "4.9"
+ },
+ "estratificar": {
+  "t": "Partición estratificada",
+  "d": "División que mantiene en cada parte la misma proporción de cada clase que en el conjunto completo.",
+  "s": "4.9"
+ },
+ "validacion_cruzada": {
+  "t": "Validación cruzada",
+  "d": "Técnica que divide el entrenamiento en k partes, entrena k veces dejando cada vez una fuera para validar y promedia los resultados.",
+  "s": "4.9"
+ }
+}

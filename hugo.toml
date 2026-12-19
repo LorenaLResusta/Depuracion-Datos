@@ -1,0 +1,73 @@
+# Sitio Hugo de los apuntes de Depuración, limpieza y clasificación de datos (5109) · Curso de especialización
+# En GitHub Pages la Action sobrescribe baseURL con la URL real del sitio.
+baseURL = "https://lorenalresusta.github.io/Depuracion-Datos/"
+locale = "es-es"
+title = "Depuración, limpieza y clasificación de datos · Curso de especialización"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 5109 Depuración, limpieza y clasificación de datos · Curso 2026/27"
+
+defaultContentLanguage = "es"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
+
+[params]
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[menu]
+  [[menu.after]]
+    name = "pandas · Guía de usuario"
+    url = "https://pandas.pydata.org/docs/user_guide/index.html"
+    weight = 10
+  [[menu.after]]
+    name = "scikit-learn · Preprocesado de datos"
+    url = "https://scikit-learn.org/stable/modules/preprocessing.html"
+    weight = 20
+  [[menu.after]]
+    name = "seaborn · Tutorial"
+    url = "https://seaborn.pydata.org/tutorial.html"
+    weight = 30
+  [[menu.after]]
+    name = "skrub · Preparar tablas para el aprendizaje automático"
+    url = "https://skrub-data.org/stable/"
+    weight = 40
+  [[menu.after]]
+    name = "pandera · Validar DataFrames"
+    url = "https://pandera.readthedocs.io/"
+    weight = 50
+
+# Versiones en texto plano para leer sin HTML: llms.txt (mapa del sitio) e index.txt en cada página
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]

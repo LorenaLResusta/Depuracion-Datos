@@ -1,0 +1,68 @@
+{
+ "paginas": {
+  "ud01-conjuntos-y-aed/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Cuatro conjuntos con las mismas medias",
+    "texto": "En 1973 el estadístico Francis Anscombe publicó cuatro conjuntos de 11 puntos con la misma media, varianza, correlación y recta de regresión. Dibujados, no se parecen en nada: uno es una recta, otro una curva y otros dos dependen de un único punto atípico. Es el argumento clásico para mirar los datos antes de calcular.",
+    "fuente": "Wikipedia · Cuarteto de Anscombe",
+    "url": "https://es.wikipedia.org/wiki/Cuarteto_de_Anscombe"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Una sonda perdida por las unidades",
+    "texto": "En 1999 la NASA perdió la sonda Mars Climate Orbiter, de 125 millones de dólares, porque un equipo calculaba el impulso de los motores en libras-fuerza y otro lo leía como newtons. Nadie había documentado ni comprobado las unidades de esa variable. Una ficha de datos con unidades lo habría evitado.",
+    "fuente": "NASA · Mars Climate Orbiter",
+    "url": "https://science.nasa.gov/mission/mars-climate-orbiter/"
+   }
+  ],
+  "ud02-calidad-estadistica/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Reforzar los aviones donde no había agujeros",
+    "texto": "En la Segunda Guerra Mundial, el estadístico Abraham Wald estudió los impactos de bala de los aviones que volvían de las misiones. En vez de reforzar las zonas con más agujeros, recomendó reforzar las que no tenían ninguno: los aviones alcanzados ahí no habían vuelto. Es el sesgo de supervivencia: los datos que faltan también hablan.",
+    "fuente": "Wikipedia · Sesgo de supervivencia",
+    "url": "https://es.wikipedia.org/wiki/Sesgo_del_superviviente"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Reconocimiento facial que fallaba con unas caras más que con otras",
+    "texto": "En 2018 el estudio Gender Shades, de Joy Buolamwini y Timnit Gebru, comprobó que tres sistemas comerciales de clasificación facial fallaban menos del 1 % con hombres de piel clara y hasta un 35 % con mujeres de piel oscura. Los conjuntos de entrenamiento tenían muy poca cobertura de esos grupos.",
+    "fuente": "Gender Shades · MIT Media Lab",
+    "url": "http://gendershades.org/"
+   }
+  ],
+  "ud03-limpieza/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Null Island, la isla que no existe",
+    "texto": "En el golfo de Guinea, en la latitud 0 y longitud 0, hay una «isla» muy visitada en los mapas digitales: Null Island. Allí acaban los registros cuyas coordenadas ausentes se guardaron como cero. Es el ejemplo perfecto de por qué un ausente nunca debe convertirse en un 0 sin pensarlo.",
+    "fuente": "Wikipedia · Null Island",
+    "url": "https://en.wikipedia.org/wiki/Null_Island"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Unas filas olvidadas en una hoja de cálculo",
+    "texto": "En 2013 un estudiante de doctorado, Thomas Herndon, intentó reproducir un influyente artículo de los economistas Reinhart y Rogoff sobre deuda pública y crecimiento. Encontró que la hoja de cálculo dejaba fuera varias filas de países en una media, además de otras decisiones discutibles. Corregido, el resultado principal cambiaba bastante.",
+    "fuente": "BBC · Reinhart, Rogoff... and Herndon",
+    "url": "https://www.bbc.com/news/magazine-22223190"
+   }
+  ],
+  "ud04-variables-y-particiones/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Un millón de dólares y un test que nadie veía",
+    "texto": "Entre 2006 y 2009 Netflix ofreció un millón de dólares a quien mejorara un 10 % su sistema de recomendación. Para que nadie hiciera trampas, los equipos solo recibían la puntuación sobre una parte de las valoraciones ocultas; el ganador se decidió con otra parte que nadie había podido usar para ajustar. Es la idea de un conjunto de test que no se toca.",
+    "fuente": "Wikipedia · Netflix Prize",
+    "url": "https://en.wikipedia.org/wiki/Netflix_Prize"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "La fuga de datos llega a la ciencia",
+    "texto": "En 2023 Sayash Kapoor y Arvind Narayanan, de la Universidad de Princeton, recopilaron cientos de artículos científicos de 17 disciplinas cuyos resultados con aprendizaje automático estaban afectados por fugas de datos: información del test o del futuro que se había colado en el entrenamiento y hacía parecer los modelos mucho mejores de lo que eran.",
+    "fuente": "Princeton · Leakage and the reproducibility crisis in ML-based science",
+    "url": "https://reproducible.cs.princeton.edu/"
+   }
+  ]
+ }
+}
