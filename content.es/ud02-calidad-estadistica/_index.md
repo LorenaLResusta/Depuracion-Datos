@@ -13,5 +13,6 @@ Un conjunto de datos puede no tener ni un error y aun así ser **malo para entre
 |---|---|
 | [Teoría](/ud02-calidad-estadistica/ud02-teoria/) | Dimensiones de la calidad, estadística descriptiva, frecuencias y distribuciones, cobertura, representatividad y sesgo, desequilibrio de clases, pruebas de hipótesis, deriva, validación con pandera, informe de calidad (7 h) |
 | [Prácticas](/ud02-calidad-estadistica/ud02-practicas/) | Calidad dimensión a dimensión, distribuciones y frecuencias, cobertura y sesgo, comparar con la población, reglas automáticas, informe y tarea del proyecto (10 h) |
+| [Juego](/ud02-calidad-estadistica/ud02-juego/) | Quiz, parejas y caza de errores para ganar la medalla |
 
 **Duración:** 17 horas (7 h de teoría y 10 h de prácticas).
