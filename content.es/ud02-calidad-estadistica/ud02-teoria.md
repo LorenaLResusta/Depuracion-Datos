@@ -285,3 +285,6 @@ Las recomendaciones del informe son el punto de partida de la [UD03](/ud03-limpi
   answer: 1
   explain: "Las expectativas sobre los datos se tratan como pruebas del código."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud02-calidad-estadistica/ud02-juego/): quiz, parejas y caza de errores.

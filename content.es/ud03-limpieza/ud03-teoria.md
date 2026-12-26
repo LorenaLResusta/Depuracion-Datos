@@ -174,6 +174,9 @@ ocup["bicis"] = ocup.groupby("estacion")["bicis"].transform(lambda s: s.interpol
 
 **Nunca** se convierte un ausente en 0 sin pensarlo: un 0 es un dato (la estación está vacía) y un ausente es la falta de dato (el sensor no respondió).
 
+> [!WARNING]
+> **Error típico:** `dropna()` nada más empezar. Mira antes cuántas filas pierdes y de quién son. Quizá borras a todas las personas mayores.
+
 {{< practicas "3.6" >}}
 
 ## 7. Valores atípicos
@@ -281,3 +284,6 @@ Al final, se **comprueba** el resultado: se vuelven a pasar las reglas de pander
   answer: 1
   explain: "Es una categorización (discretización) por intervalos fijados por el dominio."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud03-limpieza/ud03-juego/): quiz, parejas y caza de errores.

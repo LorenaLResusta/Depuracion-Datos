@@ -1,0 +1,49 @@
+quiz:
+- q: "¿Por qué se limpia con un programa y no a mano en una hoja?"
+  o: ["Se puede repetir y revisar", "Es más rápido siempre", "Es más bonito", "Las hojas no sirven"]
+  e: "Y mañana llegará otro fichero igual de sucio."
+  ref: "2-principios-de-una-limpieza-reproducible"
+- q: "¿Qué haces con el fichero original?"
+  o: ["No tocarlo nunca", "Corregirlo", "Borrarlo", "Renombrar columnas"]
+  e: "Si te equivocas, vuelves a empezar desde él."
+  ref: "2-principios-de-una-limpieza-reproducible"
+- q: "Faltan datos justo en quien peor valora el servicio. ¿Qué pasa si rellenas con la media?"
+  o: ["Ocultas el problema", "Nada", "Mejoras los datos", "Los anonimizas"]
+  e: "El hueco también informa. Añade una columna que lo indique."
+  ref: "6-valores-ausentes"
+- q: "Un viaje dura 14 horas. ¿Qué haces?"
+  o: ["Averiguar si es error o real antes de decidir", "Borrarlo siempre", "Dividirlo entre 14", "Ponerlo a cero"]
+  e: "Quizá alguien no ancló bien la bici."
+  ref: "7-valores-atípicos"
+- q: "¿Qué detecta mejor «Avda. Puerto» y «Avenida del Puerto»?"
+  o: ["Comparar por similitud", "Una igualdad exacta", "Ordenar", "Contar letras"]
+  e: "Con una revisión humana de los casos dudosos."
+  ref: "5-textos-y-categorías"
+- q: "Dos filas idénticas en los viajes, ¿son un duplicado?"
+  o: ["Si comparten identificador de viaje, sí", "Siempre", "Nunca", "Si es lunes"]
+  e: "Decide qué columnas identifican un hecho."
+  ref: "4-duplicados"
+- q: "¿Qué atributo quitarías para predecir la demanda?"
+  o: ["El nombre de la persona", "La hora", "La lluvia", "El día de la semana"]
+  e: "No aporta y es un dato personal."
+  ref: "1-seleccionar-los-atributos"
+parejas:
+- ["Imputar", "Rellenar un hueco con un valor razonado"]
+- ["Winsorizar", "Recortar extremos hasta un límite"]
+- ["`pd.to_datetime`", "Convierte texto en fecha"]
+- ["`errors='coerce'`", "Lo que no se puede convertir queda vacío"]
+- ["Categorizar", "Pasar de números a tramos"]
+- ["`pipe`", "Encadena pasos de limpieza"]
+caza:
+  titulo: "Función de limpieza con tres errores"
+  lineas:
+  - ["def limpia(df):"]
+  - ["    df = df.copy()"]
+  - ["    df[\"estacion\"] = df[\"estacion\"].str.strip().str.title()"]
+  - ["    df[\"inicio\"] = pd.to_datetime(df[\"inicio\"])", "Las fechas españolas necesitan formato: format=\"%d/%m/%Y %H:%M\". 03/04 podría leerse como marzo."]
+  - ["    df[\"minutos\"] = df[\"minutos\"].fillna(0)", "Un viaje sin dato no dura cero minutos. Se deja vacío o se calcula con inicio y fin."]
+  - ["    df = df.drop_duplicates(subset=\"usuario_id\")", "Deja un solo viaje por persona. El identificador es viaje_id."]
+  - ["    df = df[df[\"minutos\"].between(0, 720)]"]
+  - ["    return df"]
+  - ["limpio = limpia(crudo)"]
+  - ["print(len(crudo) - len(limpio), \"filas quitadas\")"]

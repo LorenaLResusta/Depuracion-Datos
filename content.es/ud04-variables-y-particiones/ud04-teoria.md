@@ -222,6 +222,9 @@ Hay **{{< g "fuga" "fuga de datos" >}}** cuando el modelo, al entrenar, usa info
 
 Una señal de alarma: si un modelo da resultados **demasiado buenos** para lo difícil que es el problema, lo primero es buscar una fuga.
 
+> [!TIP]
+> **La pregunta contra las fugas:** «en el momento de predecir, ¿ya sabré este dato?». Hazla con cada columna.
+
 {{< practicas "4.8" >}}
 
 ## 9. Particiones de entrenamiento, validación y test
@@ -298,3 +301,6 @@ Con todo ello, en [Diseño y evaluación de modelos](https://lorenalresusta.gith
   answer: 1
   explain: "Si se usa para decidir, deja de ser una estimación honesta: para decidir está la validación."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud04-variables-y-particiones/ud04-juego/): quiz, parejas y caza de errores.

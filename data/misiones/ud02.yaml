@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Qué dimensión falla si faltan los viajes de marzo?"
+  o: ["Completitud", "Unicidad", "Validez", "Exactitud"]
+  e: "Faltan registros que deberían estar."
+  ref: "1-las-dimensiones-de-la-calidad"
+- q: "«València» y «Valencia» aparecen como ciudades distintas. ¿Qué falla?"
+  o: ["Consistencia", "Actualidad", "Completitud", "Nada"]
+  e: "Afecta a cualquier recuento."
+  ref: "1-las-dimensiones-de-la-calidad"
+- q: "¿Qué es la cobertura?"
+  o: ["Qué parte de la realidad recogen tus datos", "El tamaño del fichero", "La red wifi", "El número de columnas"]
+  e: "Si solo hay datos de la app, falta quien paga con tarjeta."
+  ref: "4-cobertura-y-representatividad"
+- q: "¿Qué indica un valor p muy pequeño?"
+  o: ["Que la diferencia difícilmente se debe al azar", "Que la diferencia es grande", "Que hay un error", "Que no hay datos"]
+  e: "Con muchos datos, diferencias mínimas también lo dan. Mira el tamaño."
+  ref: "2-verificar-con-estadística"
+- q: "Los datos de este mes ya no se parecen a los del entrenamiento. ¿Qué es?"
+  o: ["Deriva", "Sobreajuste", "Un duplicado", "Una mejora"]
+  e: "Aviso de que el modelo puede empezar a fallar."
+  ref: "6-comparar-distribuciones-y-detectar-la-deriva"
+- q: "Una comprobación de calidad falla de noche. ¿Qué debe pasar?"
+  o: ["Se detiene la carga y se avisa", "Se ignora", "Se borran los datos", "Se cambia la regla"]
+  e: "Es mejor un informe tarde que un informe falso."
+  ref: "7-automatizar-las-comprobaciones"
+- q: "¿Qué haces si decides aceptar un defecto?"
+  o: ["Documentarlo con el motivo", "Nada", "Ocultarlo", "Borrar la tabla"]
+  e: "Quien use los datos tiene que saberlo."
+  ref: "8-documentar-y-decidir"
+parejas:
+- ["Exactitud", "Coincide con la realidad"]
+- ["Validez", "Cumple el formato o el rango"]
+- ["Unicidad", "Sin repetidos"]
+- ["Actualidad", "No está desfasado"]
+- ["Kolmogórov-Smirnov", "Compara dos distribuciones"]
+- ["Pandera", "Reglas de calidad en código"]
+caza:
+  titulo: "Reglas de calidad con tres errores"
+  lineas:
+  - ["esquema = pa.DataFrameSchema({"]
+  - ["    \"viaje_id\": pa.Column(int, unique=True),"]
+  - ["    \"minutos\":  pa.Column(float, pa.Check.ge(100)),", "Exige 100 minutos o más. La mayoría dura menos: es un rango como 0 a 720."]
+  - ["    \"genero\":   pa.Column(str, pa.Check.isin([\"M\", \"F\"])),", "Deja fuera otras respuestas y los vacíos. Se acuerda la lista completa."]
+  - ["    \"estacion\": pa.Column(int, pa.Check.isin(estaciones)),"]
+  - ["    \"inicio\":   pa.Column(\"datetime64[ns]\"),"]
+  - ["})"]
+  - ["try:"]
+  - ["    esquema.validate(viajes, lazy=True)"]
+  - ["except pa.errors.SchemaErrors as e:"]
+  - ["    pass", "Esconde todos los fallos. Se guarda el informe y se detiene la carga."]

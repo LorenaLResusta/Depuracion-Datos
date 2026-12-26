@@ -198,6 +198,9 @@ pasos:
     cambiar: {m: "Más allá de los bigotes: posibles atípicos"}
 {{< /animacion >}}
 
+> [!TIP]
+> **Mira veinte filas al azar.** `df.sample(20)` enseña problemas que ningún resumen muestra: textos cortados, unidades mezcladas o fechas imposibles.
+
 {{< practicas "1.5" >}}
 
 ## 6. Explorar relaciones entre variables
@@ -302,3 +305,6 @@ El Reglamento europeo de IA exige que los conjuntos de entrenamiento de los sist
   answer: 1
   explain: "Hay que comparar las columnas que describen el viaje, sin el identificador."
 {{< /quiz >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego](/ud01-conjuntos-y-aed/ud01-juego/): quiz, parejas y caza de errores.

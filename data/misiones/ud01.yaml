@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Qué haces al abrir un conjunto nuevo?"
+  o: ["`shape`, `info()`, `head()` y `describe()`", "Entrenar", "Borrar nulos", "Un gráfico en 3D"]
+  e: "Primero, saber qué tienes delante."
+  ref: "3-tipos-de-variables-y-cómo-los-ve-pandas"
+- q: "¿Qué medida resiste mejor los valores extremos?"
+  o: ["La mediana", "La media", "El máximo", "La suma"]
+  e: "Un sueldo de un millón sube la media de todo el barrio."
+  ref: "4-estadística-descriptiva-imprescindible"
+- q: "¿Qué dibujo muestra la mediana, los cuartiles y los atípicos?"
+  o: ["El diagrama de caja", "El circular", "El mapa", "La nube de palabras"]
+  e: "Permite comparar varios grupos de un vistazo."
+  ref: "5-explorar-variable-a-variable"
+- q: "Una correlación de 0,9 entre dos variables significa que…"
+  o: ["…suben y bajan casi juntas", "…una causa la otra", "…son iguales", "…hay un error"]
+  e: "Puede haber una tercera causa detrás."
+  ref: "6-explorar-relaciones-entre-variables"
+- q: "Hay viajes de 0 metros y 0 minutos. ¿Qué pueden ser?"
+  o: ["Bicis devueltas al momento por un fallo", "Récords", "Siempre fraude", "Duplicados"]
+  e: "Pregunta a quien conoce el servicio antes de borrar."
+  ref: "7-detectar-lo-que-está-mal"
+- q: "¿Qué recoge un diccionario de datos?"
+  o: ["Nombre, significado, tipo, unidad y valores de cada columna", "Traducciones", "Contraseñas", "Solo nombres"]
+  e: "¿Minutos o segundos? Que nadie tenga que adivinar."
+  ref: "8-documentar-el-conjunto-de-datos"
+- q: "Un usuario hace muchos viajes. ¿Qué relación hay?"
+  o: ["Uno a muchos", "Uno a uno", "Muchos a muchos", "Ninguna"]
+  e: "Si unes mal las tablas, contarás de más."
+  ref: "2-entidades-relaciones-y-volumetría"
+parejas:
+- ["Variable ordinal", "Categorías con orden"]
+- ["Variable nominal", "Categorías sin orden"]
+- ["Cardinalidad", "Cuántos valores distintos hay"]
+- ["Rango intercuartílico", "De Q1 a Q3"]
+- ["Asimetría", "Cola más larga hacia un lado"]
+- ["Granularidad", "Qué representa cada fila"]
+caza:
+  titulo: "Exploración con pandas: tres errores"
+  lineas:
+  - ["viajes = pd.read_csv(\"viajes.csv\", parse_dates=[\"inicio\", \"fin\"])"]
+  - ["print(viajes.shape)"]
+  - ["print(viajes.isna().sum())"]
+  - ["print(viajes[\"minutos\"].describe())"]
+  - ["viajes[\"cp\"].mean()", "El código postal es una etiqueta: su media no significa nada."]
+  - ["viajes = viajes.dropna()", "Borra filas enteras sin mirar por qué faltan datos. Puede eliminar a un grupo completo."]
+  - ["viajes[\"minutos\"].hist(bins=50)"]
+  - ["viajes.groupby(\"estacion\")[\"minutos\"].median()"]
+  - ["# correlación entre lluvia y viajes: -0,4, luego la lluvia es la única causa", "La correlación no demuestra la causa, y menos que sea la única."]
