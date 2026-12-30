@@ -54,6 +54,8 @@ La **{{< g "estandarizacion" "estandarización" >}}** (también llamada normaliz
 
 **z = (x − media) / desviación típica**
 
+{{< ilustra id="ud04-escalas" alt="La distancia va de 0 a 9000 metros y las personas de 1 a 4. Sin escalar, la distancia lo tapa todo. Estandarizadas, las dos tienen media cero y se comparan en igualdad." pie="Sin escalar manda la columna con los números más grandes." >}}
+
 El resultado tiene media 0 y desviación típica 1, y se lee como «cuántas desviaciones se aleja este valor de la media». No cambia la forma de la distribución: si era asimétrica, lo sigue siendo.
 
 ```python
@@ -109,6 +111,8 @@ personas = (viajes.groupby("usuario")
 personas["log_viajes"] = np.log1p(personas["viajes"])
 ```
 
+{{< ilustra id="ud01-log" alt="A la izquierda, un histograma con casi todos los valores pequeños y una cola larga. A la derecha, los mismos datos tras el logaritmo: la forma queda simétrica." pie="El logaritmo encoge la cola y reparte los valores." >}}
+
 {{< practicas "4.4" >}}
 
 ## 5. Codificar las variables categóricas
@@ -135,6 +139,8 @@ abono = orden.fit_transform(tr[["abono"]])
 
 `handle_unknown="ignore"` evita que el modelo falle si en el futuro aparece una categoría nueva (una estación que se abre después del entrenamiento).
 
+{{< ilustra id="ud01-onehot" alt="La columna tiempo con sol, lluvia y nubes se convierte en tres columnas de ceros y unos. Con 1, 2 y 3 el modelo creería que nubes es el triple que sol." pie="Una columna por valor: así no se inventa un orden que no existe." >}}
+
 {{< practicas "4.5" >}}
 
 ## 6. Calendario, ciclos y retardos
@@ -152,6 +158,8 @@ En problemas que dependen del tiempo, como la demanda de bicis, las variables m�
 - **{{< g "retardo" "Retardos" >}}** (*lags*): el valor de la variable en momentos anteriores. Para predecir los viajes de una estación a las 8:00, los viajes de esa estación ayer a las 8:00 (retardo 24) y hace una semana a las 8:00 (retardo 168) son muy informativos. Se calculan **por estación** con `groupby().shift()`.
 
 Primero hay que tener **todas** las horas, también las que no tuvieron viajes (con 0); si no, `shift(24)` no sería «24 horas antes» sino «24 filas antes».
+
+{{< ilustra id="ud04-ciclo" alt="La hora colocada en un reloj de 24 horas. Las 23 y las 0 son vecinas en el círculo, aunque como números estén a 23 de distancia. Por eso se usan el seno y el coseno." pie="En el círculo, las 23 y las 0 están juntas." >}}
 
 {{< practicas "4.6" >}}
 
@@ -220,6 +228,8 @@ Hay **{{< g "fuga" "fuga de datos" >}}** cuando el modelo, al entrenar, usa info
 | Mismo individuo en dos particiones | viajes de una misma persona en entrenamiento y test, cuando se quiere predecir para personas nuevas | particiones por grupo |
 | Duplicados repartidos | el mismo viaje duplicado en entrenamiento y en test | eliminar duplicados antes de dividir |
 
+{{< ilustra id="ud04-fuga" alt="Fuga de datos: para predecir las bicis de las 9 se usa una columna que solo se conoce a las 12. En las pruebas el modelo acierta casi todo; en la realidad ese dato aún no existe." pie="Pregunta siempre: ¿este dato existía en el momento de predecir?" >}}
+
 Una señal de alarma: si un modelo da resultados **demasiado buenos** para lo difícil que es el problema, lo primero es buscar una fuga.
 
 > [!TIP]
@@ -257,6 +267,8 @@ te = h[h["hora"] >= "2026-11-01"]
 # ¿se vaciará?: clase desequilibrada, partición estratificada
 X_tr, X_te, y_tr, y_te = train_test_split(X, y, test_size=0.2, stratify=y, random_state=2026)
 ```
+
+{{< ilustra id="ud03-cortar" alt="Para dividir una serie se corta por una fecha: antes para entrenar y después para probar. Si se reparten los días al azar, el modelo entrena con días del futuro y el resultado engaña." pie="El futuro nunca puede estar en el entrenamiento." >}}
 
 {{< practicas "4.9" >}}
 

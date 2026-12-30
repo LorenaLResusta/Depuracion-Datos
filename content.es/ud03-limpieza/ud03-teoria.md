@@ -177,6 +177,8 @@ ocup["bicis"] = ocup.groupby("estacion")["bicis"].transform(lambda s: s.interpol
 > [!WARNING]
 > **Error típico:** `dropna()` nada más empezar. Mira antes cuántas filas pierdes y de quién son. Quizá borras a todas las personas mayores.
 
+{{< ilustra id="ud03-ausentes" alt="Una columna con un hueco y tres salidas. Borrar la fila pierde los demás datos. Poner la mediana conserva la fila pero inventa un valor. Marcarlo añade una columna que dice que faltaba." pie="Rellenar inventa un dato: conviene marcar que faltaba." >}}
+
 {{< practicas "3.6" >}}
 
 ## 7. Valores atípicos
@@ -253,6 +255,8 @@ X_test = preparar.transform(test)
 ```
 
 Al final, se **comprueba** el resultado: se vuelven a pasar las reglas de pandera de la UD02 sobre los datos limpios (ahora no deberían fallar), se compara con la copia de referencia de BiciTuria y se guarda el registro de cuántas filas ha cambiado cada paso.
+
+{{< ilustra id="ud03-tuberia" alt="La limpieza encadenada: tipos, duplicados, textos, ausentes y atípicos. Entra el fichero original, que no se toca, y sale uno limpio. Se puede repetir entera con datos nuevos." pie="El original no se toca: el limpio se puede volver a generar." >}}
 
 {{< practicas "3.9" >}}
 
