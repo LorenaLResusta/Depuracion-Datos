@@ -124,6 +124,8 @@ print(chisquare(obs, esperado))     # valor p muy pequeño: la muestra no se rep
 
 Un valor p pequeño (por convenio, menor que 0,05) indica que la diferencia no se explica por azar. Eso no dice si es **grave**: con miles de datos, cualquier diferencia mínima sale significativa. Hay que mirar también **cuánto** se diferencian las proporciones.
 
+{{< ilustra id="ud02-cobertura" alt="Reparto por barrios en la ciudad y en los datos. En la ciudad son 40, 35 y 25 por ciento. En los datos, 70, 25 y 5. El barrio del oeste casi no aparece: el modelo no aprenderá sobre él." pie="El oeste es la cuarta parte de la ciudad y casi no está en los datos." >}}
+
 {{< practicas "2.4" >}}
 
 ## 5. Sesgo y desequilibrio
@@ -203,6 +205,8 @@ def psi(ref, act, bins=10):
 ```
 
 La **deriva** importa porque un modelo entrenado con los datos de 2026 se usará en 2027: si abren estaciones nuevas o cambian las tarifas, los datos cambian y el modelo empeora sin avisar. Medir la deriva es una tarea continua que se automatiza en producción.
+
+{{< ilustra id="ud02-deriva" alt="Dos distribuciones de la duración de los viajes. La de enero tiene el centro en 12 minutos; la de junio se ha movido a 20. Un modelo entrenado con enero ya no describe junio." pie="La forma es parecida, pero se ha movido: eso es deriva." >}}
 
 {{< practicas "2.6" >}}
 

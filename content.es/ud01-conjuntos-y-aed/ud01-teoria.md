@@ -131,6 +131,8 @@ Para resumir una variable numérica se usan medidas de **centro**, **dispersión
 
 Para las categóricas, la herramienta es la **tabla de frecuencias**: `s.value_counts(dropna=False)` (con `dropna=False` para que aparezcan también los vacíos) y `normalize=True` para verla en proporciones.
 
+{{< ilustra id="ud01-caja" alt="Diagrama de caja de los minutos de viaje. La caja va del 25 al 75 por ciento de los datos, la raya es la mediana, los bigotes llegan hasta los últimos valores normales y los puntos sueltos son atípicos." pie="La mitad de los viajes está dentro de la caja." >}}
+
 {{< practicas "1.4" >}}
 
 ## 5. Explorar variable a variable
@@ -227,6 +229,8 @@ La correlación de **Pearson** mide relaciones lineales y es sensible a atípico
 
 Unir tablas amplía la exploración: viajes con el tiempo de su hora, con el barrio de su estación, con el abono de la persona. Cada unión es una oportunidad de descubrir claves que no casan.
 
+{{< ilustra id="ud01-correlacion" alt="Tres nubes de puntos. Correlación cercana a más 1: suben juntas. Cercana a 0: sin forma. Cercana a menos 1: cuando una sube la otra baja." pie="El signo dice la dirección; el tamaño, lo juntos que están los puntos." >}}
+
 {{< practicas "1.6" >}}
 
 ## 7. Detectar lo que está mal
@@ -240,6 +244,8 @@ El objetivo final del AED en este módulo es **localizar los problemas** antes d
 | **Mala codificación** | géneros «H», «HOMBRE», «Hombre»; códigos postales `46010.0`; textos con «Ã©» | `value_counts()`, tipos inesperados, patrones con expresiones regulares |
 | **{{< g "atipico" "Valores atípicos" >}}** | viajes de varios días, picos de ocupación | cajas, regla del {{< g "iqr" "IQR" >}}, puntuación z, gráficos |
 | **Duplicados** | el mismo viaje dos veces con distinto `id` | `df.duplicated(subset=[...])` sin la columna de identificador |
+
+{{< ilustra id="ud01-errores" alt="Una tabla pequeña con cuatro errores señalados: una fila repetida, una batería del 140 por ciento, una fecha imposible, 31 de febrero, y un hueco." pie="Cuatro errores típicos en cinco filas." >}}
 
 ```python
 q1, q3 = viajes["minutos"].quantile([.25, .75])
